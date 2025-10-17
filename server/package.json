@@ -2,21 +2,35 @@
   "name": "server",
   "version": "1.0.0",
   "description": "",
+<<<<<<< HEAD
   "main": "server.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "start": "node server.js"
+=======
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+>>>>>>> f66badc1a169768054cfcc02a16fe503747358db
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "dependencies": {
     "bcrypt": "^6.0.0",
+<<<<<<< HEAD
+=======
+    "cookie-parser": "^1.4.7",
+>>>>>>> f66badc1a169768054cfcc02a16fe503747358db
     "cors": "^2.8.5",
     "dotenv": "^17.2.3",
     "express": "^5.1.0",
     "jsonwebtoken": "^9.0.2",
     "mongoose": "^8.19.1",
+<<<<<<< HEAD
+=======
+    "nodemon": "^3.1.10",
+>>>>>>> f66badc1a169768054cfcc02a16fe503747358db
     "router": "^2.2.0"
   }
 }
